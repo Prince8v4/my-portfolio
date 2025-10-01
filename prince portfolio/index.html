@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section 1: About Me -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-left">
+                    <div class="profile-image-container">
+                        <img src="prince.jpg" alt="Profile Picture" class="profile-image">
+                    </div>
+                </div>
+                <div class="about-right">
+                    <h1 class="about-name">Prince Kumar</h1>
+                    <h2 class="about-title">Web Developer & AI Prompt Engineer</h2>
+                    <p class="about-bio">
+                        I am a passionate developer with expertise in creating modern web applications and crafting intelligent AI prompts. I love turning complex problems into simple, beautiful, and intuitive designs.
+                    </p>
+                    <a href="prince resume.pdf" download>
+                        <button class="download-btn">
+                            <span>Download Resume</span>
+                            <svg class="arrow-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 3V17M10 17L16 11M10 17L4 11" 
+                                    stroke="currentColor" stroke-width="2" 
+                                    stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Projects -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">My Work</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="Screenshot 2025-10-01 175335.png" alt="Project 1" class="project-image">
+                    </div>
+                    <h3 class="project-title">E-Commerce Platform</h3>
+                    <p class="project-description">A full-featured online shopping platform with cart functionality, payment integration, and admin dashboard.</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Services -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <h2 class="section-title">What I Offer</h2>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-description">
+                        Building responsive, high-performance websites from the ground up using modern technologies like HTML5, CSS3, JavaScript, and React.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">AI Prompting</h3>
+                    <p class="service-description">
+                        Crafting precise and effective prompts for AI models like GPT to generate creative content, solve complex problems, and automate tasks.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Skills -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">My Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-circle" data-skill="HTML">
+                    <span class="skill-name">HTML</span>
+                </div>
+                <div class="skill-circle" data-skill="CSS">
+                    <span class="skill-name">CSS</span>
+                </div>
+                <div class="skill-circle" data-skill="JavaScript">
+                    <span class="skill-name">JavaScript</span>
+                </div>
+                <div class="skill-circle" data-skill="React">
+                    <span class="skill-name">React</span>
+                </div>
+                <div class="skill-circle" data-skill="Node.js">
+                    <span class="skill-name">Node.js</span>
+                </div>
+                <div class="skill-circle" data-skill="Python">
+                    <span class="skill-name">Python</span>
+                </div>
+                <div class="skill-circle" data-skill="Prompt Engineering">
+                    <span class="skill-name">Prompt Engineering</span>
+                </div>
+                <div class="skill-circle" data-skill="Git">
+                    <span class="skill-name">Git</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    
